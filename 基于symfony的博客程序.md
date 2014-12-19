@@ -1,1 +1,2 @@
-Welcome to the sfblog wiki!### 这是我的基于symfony2 的一个博客程序
+Welcome to the sfblog wiki!
+### 这是我的基于symonfy2的博客程序
